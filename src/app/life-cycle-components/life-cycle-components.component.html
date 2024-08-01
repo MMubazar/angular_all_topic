@@ -8,10 +8,8 @@
   <button (click)="increment()">Increment</button>
   <button (click)="decrement()">Decrement</button>
 </div>
-
 <br />
 <br />
-
 <h1>Example#03 Form</h1>
 <form [formGroup]="form" (ngSubmit)="onSubmit()">
   <div *ngFor="let control of config">
