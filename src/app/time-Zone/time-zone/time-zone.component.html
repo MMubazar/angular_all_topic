@@ -1,0 +1,83 @@
+<p>time-zone works!</p>
+
+<!-- <div>
+  <label>Select Country</label>
+  <select [(ngModel)]="selectedTimezone" (change)="updateTime()">
+    <option *ngFor="let timezone of timezones" [value]="timezone">
+      {{ timezone }}
+    </option>
+  </select>
+</div>
+
+<div>
+  <label>Select Time:</label>
+  <input [(ngModel)]="selectedTime" type="time" (change)="convertTime()" />
+</div>
+
+<div>
+  <p>Converted Time: {{ convertedTime }}</p>
+</div> -->
+
+<!-- -----------------------------------------For date------------------------------- -->
+<!-- 
+<div>
+  <label for="startDate">Start Date:</label>
+  <input
+    type="date"
+    id="startDate"
+    [(ngModel)]="startDate"
+    (change)="updateDates()"
+  />
+
+  <label for="endDate">End Date:</label>
+  <input
+    type="date"
+    id="endDate"
+    [(ngModel)]="endDate"
+    (change)="updateDates()"
+  />
+</div>
+
+<div>
+  <label for="timezone">Select Timezone:</label>
+  <select id="timezone" [(ngModel)]="selectedTimezone" (change)="updateDates()">
+    <option *ngFor="let timezone of timezones" [value]="timezone">
+      {{ timezone }}
+    </option>
+  </select>
+</div>
+
+<div>
+  <p>Converted Start Date: {{ convertedStartDate }}</p>
+  <p>Converted End Date: {{ convertedEndDate }}</p>
+</div> -->
+
+<div>
+  <label for="startTime">Start Time:</label>
+  <input
+    type="time"
+    id="startTime"
+    [(ngModel)]="startTime"
+    (change)="updateTimes()"
+  />
+
+  <label for="endTime">End Time:</label>
+  <input
+    type="time"
+    id="endTime"
+    [(ngModel)]="endTime"
+    (change)="updateTimes()"
+  />
+
+  <label for="timezone">Select Timezone:</label>
+  <select id="timezone" [(ngModel)]="selectedTimezone" (change)="updateTimes()">
+    <option *ngFor="let timezone of timezones" [value]="timezone">
+      {{ timezone }}
+    </option>
+  </select>
+
+  <div>
+    <p>Converted Start Time: {{ convertedStartTime }}</p>
+    <p>Converted End Time: {{ convertedEndTime }}</p>
+  </div>
+</div>
